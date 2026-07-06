@@ -1,0 +1,16 @@
+langchain
+langchain-core
+langchain-community
+
+langchain-mistralai
+mistralai
+
+python-dotenv
+
+faiss-cpu
+
+pypdf
+
+tiktoken
+
+sentence-transformers
